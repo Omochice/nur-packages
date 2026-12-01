@@ -65,13 +65,13 @@
   };
   gh-dep = {
     pname = "gh-dep";
-    version = "v0.11.11";
+    version = "v0.11.12";
     src = fetchFromGitHub {
       owner = "jackchuka";
       repo = "gh-dep";
-      rev = "v0.11.11";
+      rev = "v0.11.12";
       fetchSubmodules = false;
-      sha256 = "sha256-74Zexz4xDDc+ob8vrd7P+yeGWBBQr3DwK1+tirFo7NM=";
+      sha256 = "sha256-wbEkVXTAG7n0M/5b4sgWD53woUFdTGMvVGxqPVNGtKw=";
     };
   };
   gh-grep = {
