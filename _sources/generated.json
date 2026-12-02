@@ -310,12 +310,12 @@
             "name": null,
             "owner": "timo-reymann",
             "repo": "gitlab-ci-verify",
-            "rev": "v2.14.0",
-            "sha256": "sha256-46oyXR05NeMJNRVbl744VULIZJS5/kjapAiKOnM5DrM=",
+            "rev": "v2.14.1",
+            "sha256": "sha256-P0llWX9/Rtsrd1E8a2AJfsJkioQXw5mtkQyXohHdIIM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.14.0"
+        "version": "v2.14.1"
     },
     "glci": {
         "cargoLock": null,
