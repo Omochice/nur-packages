@@ -60,7 +60,7 @@ src.manual = "1.4.0"
 
 [gitlab-ci-verify]
 fetch.github = "timo-reymann/gitlab-ci-verify"
-src.manual = "v2.14.2"
+src.manual = "v3.0.0"
 
 [glci]
 fetch.git = "https://gitlab.com/gitlab-org/ci-cd/runner-tools/glci"
