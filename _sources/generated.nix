@@ -164,13 +164,13 @@
   };
   gitlab-ci-verify = {
     pname = "gitlab-ci-verify";
-    version = "v2.14.1";
+    version = "v2.14.2";
     src = fetchFromGitHub {
       owner = "timo-reymann";
       repo = "gitlab-ci-verify";
-      rev = "v2.14.1";
+      rev = "v2.14.2";
       fetchSubmodules = false;
-      sha256 = "sha256-P0llWX9/Rtsrd1E8a2AJfsJkioQXw5mtkQyXohHdIIM=";
+      sha256 = "sha256-kYO94v2BvnJeYKkr+2HIYf6BsED1picimlHtbT4fPuI=";
     };
   };
   glci = {
