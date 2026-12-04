@@ -133,7 +133,7 @@ src.manual = "1.5.1"
 [veridex]
 fetch.git = "https://android.googlesource.com/platform/prebuilts/runtime"
 git.sparseCheckout = ["appcompat"]
-src.manual = "android-17.0.0_r1"
+src.manual = "android-17.0.0_r2"
 
 [vim-startuptime]
 fetch.github = "rhysd/vim-startuptime"

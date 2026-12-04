@@ -343,10 +343,10 @@
   };
   veridex = {
     pname = "veridex";
-    version = "android-17.0.0_r1";
+    version = "android-17.0.0_r2";
     src = fetchgit {
       url = "https://android.googlesource.com/platform/prebuilts/runtime";
-      rev = "android-17.0.0_r1";
+      rev = "android-17.0.0_r2";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
