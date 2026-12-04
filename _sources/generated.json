@@ -643,7 +643,7 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "android-17.0.0_r1",
+            "rev": "android-17.0.0_r2",
             "sha256": "sha256-U0hcP06Y+Xwp4R8iS+2atZfpn/2XC2BwSKMMK9oez0c=",
             "sparseCheckout": [
                 "appcompat"
@@ -651,7 +651,7 @@
             "type": "git",
             "url": "https://android.googlesource.com/platform/prebuilts/runtime"
         },
-        "version": "android-17.0.0_r1"
+        "version": "android-17.0.0_r2"
     },
     "vim-startuptime": {
         "cargoLock": null,
