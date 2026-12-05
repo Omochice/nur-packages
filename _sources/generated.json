@@ -423,12 +423,12 @@
             "name": null,
             "owner": "Omochice",
             "repo": "nyctereutes",
-            "rev": "v0.8.0",
-            "sha256": "sha256-Dg8hcvNz/CCZ02uUPH5Rq90mfVKfsSSY5zTWRtOWuQw=",
+            "rev": "v0.9.0",
+            "sha256": "sha256-NoBTsmp4Fgj71PJUTW3olH2r7zEyEvUvtGosZO9I3Ew=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.8.0"
+        "version": "v0.9.0"
     },
     "octocov": {
         "cargoLock": null,
