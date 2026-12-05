@@ -281,10 +281,10 @@
   };
   salesforce-cli = {
     pname = "salesforce-cli";
-    version = "2.146.3";
+    version = "2.160.6";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.146.3.tgz";
-      sha256 = "sha256-TZcQOspYEsfjD4Gg/cHWHhuCZpXzwhPVNrJS1b2hrCY=";
+      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.160.6.tgz";
+      sha256 = "sha256-NlEz+DpkrDpu252vTN348Urg39OQzTIKgghJFnfr+7U=";
     };
   };
   slack-reminder = {
