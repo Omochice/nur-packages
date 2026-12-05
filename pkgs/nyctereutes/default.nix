@@ -24,6 +24,6 @@ buildGoLatestModule rec {
   nativeBuildInputs = [ makeWrapper ];
   # A suffix rather than a prefix, so a glab the user already has on PATH keeps taking precedence.
   postInstall = "wrapProgram $out/bin/nyctereutes --suffix PATH : ${lib.makeBinPath [ glab ]}";
-  vendorHash = "sha256-3VHZrl7bgnyKV8meOKrWbhdGmS3LJps78utai+JvDqY=";
+  vendorHash = "sha256-PVTH735VQvhX1CA+rqJ7+tJA6i065Pr9Rv1PPKBqIdQ=";
   # keep-sorted end
 }
