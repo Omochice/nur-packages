@@ -226,13 +226,13 @@
   };
   nyctereutes = {
     pname = "nyctereutes";
-    version = "v0.8.0";
+    version = "v0.9.0";
     src = fetchFromGitHub {
       owner = "Omochice";
       repo = "nyctereutes";
-      rev = "v0.8.0";
+      rev = "v0.9.0";
       fetchSubmodules = false;
-      sha256 = "sha256-Dg8hcvNz/CCZ02uUPH5Rq90mfVKfsSSY5zTWRtOWuQw=";
+      sha256 = "sha256-NoBTsmp4Fgj71PJUTW3olH2r7zEyEvUvtGosZO9I3Ew=";
     };
   };
   octocov = {
