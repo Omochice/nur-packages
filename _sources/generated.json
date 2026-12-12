@@ -523,11 +523,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TZcQOspYEsfjD4Gg/cHWHhuCZpXzwhPVNrJS1b2hrCY=",
+            "sha256": "sha256-pNVYv4FsVhJicZboyxHFZdwPStYS2CF9oQTVg5b4Iq0=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@salesforce/cli/-/cli-2.146.3.tgz"
+            "url": "https://registry.npmjs.org/@salesforce/cli/-/cli-2.161.16.tgz"
         },
-        "version": "2.146.3"
+        "version": "2.161.16"
     },
     "slack-reminder": {
         "cargoLock": null,
