@@ -37,6 +37,6 @@ buildGoLatestModule rec {
     license = licenses.gpl3Plus;
     mainProgram = "gitlab-ci-verify";
   };
-  vendorHash = "sha256-Ie/IgbFlz838KfBi7Teqy6V0Mpl8b6PnBL8GzM9juHI=";
+  vendorHash = "sha256-yMPL4taVdF7PYaJIvprM8UCQ4t0UMnxt6nPGrYuuq6c=";
   # keep-sorted end
 }
