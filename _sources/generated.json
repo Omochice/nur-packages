@@ -121,12 +121,12 @@
             "name": null,
             "owner": "jackchuka",
             "repo": "gh-dep",
-            "rev": "v0.11.12",
-            "sha256": "sha256-wbEkVXTAG7n0M/5b4sgWD53woUFdTGMvVGxqPVNGtKw=",
+            "rev": "v0.11.13",
+            "sha256": "sha256-TI4qtG8uMNfBtuLF6HogMirZWXEylEO3E6jhXMs5EVc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.11.12"
+        "version": "v0.11.13"
     },
     "gh-grep": {
         "cargoLock": null,
