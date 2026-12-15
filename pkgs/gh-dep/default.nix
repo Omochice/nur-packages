@@ -17,6 +17,6 @@ buildGoLatestModule rec {
   meta.homepage = "https://github.com/jackchuka/gh-dep";
   meta.license = lib.licenses.mit;
   meta.mainProgram = "gh-dep";
-  vendorHash = "sha256-MqWsK5HoSSa6erz4RWSgd4Vmv1mCNeM1HzdrXBSo1sY=";
+  vendorHash = "sha256-nFplNY4zjv1lkS6I8vra0KisYgqFNNOkd9+DYW7z2Qw=";
   # keep-sorted end
 }
