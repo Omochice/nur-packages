@@ -218,10 +218,10 @@
   };
   modern-web-guidance = {
     pname = "modern-web-guidance";
-    version = "1.0.4";
+    version = "1.0.5";
     src = fetchurl {
-      url = "https://registry.npmjs.org/modern-web-guidance/-/modern-web-guidance-1.0.4.tgz";
-      sha256 = "sha256-D3KNLsgfz22c8r1t9g8fO+nwDpcshfIj7F61RU6HcuY=";
+      url = "https://registry.npmjs.org/modern-web-guidance/-/modern-web-guidance-1.0.5.tgz";
+      sha256 = "sha256-0KoZTQdCrFZJo3St70J/BaLPrCkPgB6dToyEyt9Tp1Q=";
     };
   };
   nyctereutes = {
