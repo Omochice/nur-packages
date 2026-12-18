@@ -20,6 +20,6 @@ buildNpmPackage rec {
     license = licenses.mit;
     mainProgram = "sort-package-json";
   };
-  npmDepsHash = "sha256-YqQXrWUi9+Gf8Ni2qcFy/cl3OOsI255/gt0tMDhqpko=";
+  npmDepsHash = "sha256-6EXgFwaULC8Y8gZ0+zN02o1IXIHjxIU4izqyLYEfp4E=";
   # keep-sorted end
 }
