@@ -367,13 +367,13 @@
   };
   zsp = {
     pname = "zsp";
-    version = "v2.0.1";
+    version = "v2.2.0";
     src = fetchFromGitHub {
       owner = "zapstore";
       repo = "zsp";
-      rev = "v2.0.1";
+      rev = "v2.2.0";
       fetchSubmodules = false;
-      sha256 = "sha256-iHg6BXiyvEAxysL/JwJnZ6GgCaJY1nyZotMi3NOVutc=";
+      sha256 = "sha256-/YQNDrc2zQCQ1ZpUAWoyQUhB1AhXVqdHzr4zLYPUfns=";
     };
   };
 }
