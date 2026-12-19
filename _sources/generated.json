@@ -329,13 +329,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "v0.8.0",
-            "sha256": "sha256-vlz75vm09jrtcMMobx51Lnj7sTtObBqHyeLCaBPoR9g=",
+            "rev": "v0.9.0",
+            "sha256": "sha256-z2J5hpwMAzb5nQJM1JPg9dz8TlLKFtET9/P/L8LyQQQ=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.com/gitlab-org/ci-cd/runner-tools/glci"
         },
-        "version": "v0.8.0"
+        "version": "v0.9.0"
     },
     "godoclint": {
         "cargoLock": null,

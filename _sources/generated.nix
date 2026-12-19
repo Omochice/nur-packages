@@ -175,15 +175,15 @@
   };
   glci = {
     pname = "glci";
-    version = "v0.8.0";
+    version = "v0.9.0";
     src = fetchgit {
       url = "https://gitlab.com/gitlab-org/ci-cd/runner-tools/glci";
-      rev = "v0.8.0";
+      rev = "v0.9.0";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-vlz75vm09jrtcMMobx51Lnj7sTtObBqHyeLCaBPoR9g=";
+      sha256 = "sha256-z2J5hpwMAzb5nQJM1JPg9dz8TlLKFtET9/P/L8LyQQQ=";
     };
   };
   godoclint = {
