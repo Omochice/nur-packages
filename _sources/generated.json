@@ -163,12 +163,12 @@
             "name": null,
             "owner": "babarot",
             "repo": "gh-infra",
-            "rev": "v0.24.0",
-            "sha256": "sha256-04zBt0x465kG7MtPBnaYMBxqgs/uTqNM1mcUNnLh1VU=",
+            "rev": "v0.25.0",
+            "sha256": "sha256-6jDF3lORretLhJ9oyCxVVzahBGhR/4tM465R1fe7I6g=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.24.0"
+        "version": "v0.25.0"
     },
     "gh-triage": {
         "cargoLock": null,

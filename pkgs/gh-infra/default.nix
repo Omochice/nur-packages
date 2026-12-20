@@ -19,6 +19,6 @@ buildGoLatestModule rec {
   meta.homepage = "https://github.com/babarot/gh-infra/";
   meta.license = lib.licenses.mit;
   meta.mainProgram = "gh-infra";
-  vendorHash = "sha256-/ScBMf3LddAXtW2LaEN47EwRtQfNYnZygy8m3NqaRus=";
+  vendorHash = "sha256-M/YD9D4kRcoio8Dn3eGKtzknhhkvnwmgvEqOHrRSxRU=";
   # keep-sorted end
 }
