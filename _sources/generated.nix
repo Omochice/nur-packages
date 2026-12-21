@@ -300,13 +300,13 @@
   };
   sort-package-json = {
     pname = "sort-package-json";
-    version = "v4.2.0";
+    version = "v4.2.1";
     src = fetchFromGitHub {
       owner = "keithamus";
       repo = "sort-package-json";
-      rev = "v4.2.0";
+      rev = "v4.2.1";
       fetchSubmodules = false;
-      sha256 = "sha256-bF9Bm9uSTyfI5MXf6AcnZmpm7g8u/MRCT6Tdz6Zj5nk=";
+      sha256 = "sha256-0VXg/IoYYxclMN2nCaClU7aZd9w2jzuH477O/8vJqY8=";
     };
   };
   turtles-darwin-aarch64 = {

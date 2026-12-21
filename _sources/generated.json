@@ -564,12 +564,12 @@
             "name": null,
             "owner": "keithamus",
             "repo": "sort-package-json",
-            "rev": "v4.2.0",
-            "sha256": "sha256-bF9Bm9uSTyfI5MXf6AcnZmpm7g8u/MRCT6Tdz6Zj5nk=",
+            "rev": "v4.2.1",
+            "sha256": "sha256-0VXg/IoYYxclMN2nCaClU7aZd9w2jzuH477O/8vJqY8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v4.2.0"
+        "version": "v4.2.1"
     },
     "turtles-darwin-aarch64": {
         "cargoLock": null,
