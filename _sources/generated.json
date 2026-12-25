@@ -387,12 +387,12 @@
             "name": null,
             "owner": "jesseduffield",
             "repo": "lazygit",
-            "rev": "v0.68.0",
-            "sha256": "sha256-zp2mBasYqWmWA1K5ttacmX2RXrocihNNT71REM7xDkk=",
+            "rev": "v0.69.0",
+            "sha256": "sha256-/Q3rI0vrPCjG4s8tEGkwrOjGQ/816LqpPdVGRKhTEV8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.68.0"
+        "version": "v0.69.0"
     },
     "modern-web-guidance": {
         "cargoLock": null,
