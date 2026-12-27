@@ -207,13 +207,13 @@
   };
   lazygit = {
     pname = "lazygit";
-    version = "v0.68.0";
+    version = "v0.69.0";
     src = fetchFromGitHub {
       owner = "jesseduffield";
       repo = "lazygit";
-      rev = "v0.68.0";
+      rev = "v0.69.0";
       fetchSubmodules = false;
-      sha256 = "sha256-zp2mBasYqWmWA1K5ttacmX2RXrocihNNT71REM7xDkk=";
+      sha256 = "sha256-/Q3rI0vrPCjG4s8tEGkwrOjGQ/816LqpPdVGRKhTEV8=";
     };
   };
   modern-web-guidance = {
