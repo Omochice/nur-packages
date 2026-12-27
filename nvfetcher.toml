@@ -110,6 +110,10 @@ src.manual = "v0.4.2"
 fetch.url = "https://registry.npmjs.org/@salesforce/cli/-/cli-$ver.tgz"
 src.manual = "2.146.3"
 
+[secretlint]
+fetch.github = "secretlint/secretlint"
+src.manual = "v15.4.0"
+
 [slack-reminder]
 fetch.github = "skanehira/slack-reminder"
 src.manual = "v0.1.1"

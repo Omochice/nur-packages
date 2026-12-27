@@ -86,6 +86,7 @@ in
   salesforce-cli = pkgs.callPackage ./pkgs/salesforce-cli/default.nix {
     source = sources.salesforce-cli;
   };
+  secretlint = pkgs.callPackage ./pkgs/secretlint/default.nix { source = sources.secretlint; };
   slack-reminder = pkgs.callPackage ./pkgs/slack-reminder/default.nix {
     source = sources.slack-reminder;
   };
