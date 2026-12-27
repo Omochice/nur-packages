@@ -186,6 +186,17 @@
       sha256 = "sha256-vlz75vm09jrtcMMobx51Lnj7sTtObBqHyeLCaBPoR9g=";
     };
   };
+  go-covimerage = {
+    pname = "go-covimerage";
+    version = "v0.1.0";
+    src = fetchFromGitHub {
+      owner = "Omochice";
+      repo = "go-covimerage";
+      rev = "v0.1.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-GWSEWtvc7uTUk6b5lhs7Ns6cDAIpASbHeWePvq8xwSw=";
+    };
+  };
   godoclint = {
     pname = "godoclint";
     version = "v0.11.4";
