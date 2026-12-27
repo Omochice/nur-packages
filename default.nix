@@ -65,6 +65,9 @@ in
     source = sources.gitlab-ci-verify;
   };
   glci = pkgs.callPackage ./pkgs/glci/default.nix { source = sources.glci; };
+  go-covimerage = pkgs.callPackage ./pkgs/go-covimerage/default.nix {
+    source = sources.go-covimerage;
+  };
   godoclint = pkgs.callPackage ./pkgs/godoclint/default.nix { source = sources.godoclint; };
   ibm-plex-sans-jp = pkgs.callPackage ./pkgs/data/fonts/ibm-plex-sans-jp/default.nix {
     source = sources.ibm-plex-sans-jp;
