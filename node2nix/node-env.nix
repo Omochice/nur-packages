@@ -459,6 +459,8 @@ let
         # steps, postprocessing etc.
 
         export HOME=$TMPDIR
+        # npm 12 rejects `--nodedir` and npm 11 already warns about `npm_config_nodedir`, because nodedir is an option of node-gyp rather than npm.
+        export npm_package_config_node_gyp_nodedir=${nodeSources}
         cd "${packageName}"
         runHook preRebuild
 
@@ -479,7 +481,7 @@ let
           node ${addIntegrityFieldsScript}
         ''}
 
-        npm ${forceOfflineFlag} --nodedir=${nodeSources} ${npmFlags} ${lib.optionalString production "--production"} rebuild
+        npm ${forceOfflineFlag} ${npmFlags} ${lib.optionalString production "--production"} rebuild
 
         runHook postRebuild
 
@@ -488,7 +490,7 @@ let
             # NPM tries to download packages even when they already exist if npm-shrinkwrap is used.
             rm -f npm-shrinkwrap.json
 
-            npm ${forceOfflineFlag} --nodedir=${nodeSources} --no-bin-links --ignore-scripts ${npmFlags} ${lib.optionalString production "--production"} install
+            npm ${forceOfflineFlag} --no-bin-links --ignore-scripts ${npmFlags} ${lib.optionalString production "--production"} install
         fi
 
         # Link executables defined in package.json
