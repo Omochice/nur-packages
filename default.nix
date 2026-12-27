@@ -21,7 +21,7 @@ let
       writeShellScript
       srcOnly
       ;
-    nodejs = pkgs.nodejs_latest;
+    nodejs = pkgs.nodejs;
     inherit pkgs;
     libtool = if pkgs.stdenv.hostPlatform.isDarwin then pkgs.cctools or pkgs.darwin.cctools else null;
   };
