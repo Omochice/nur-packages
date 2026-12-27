@@ -550,6 +550,27 @@
         },
         "version": "2.146.3"
     },
+    "secretlint": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "secretlint",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "secretlint",
+            "repo": "secretlint",
+            "rev": "v15.4.0",
+            "sha256": "sha256-xU8g2xFQ2XX5ariT/3dMHlIcYGhPfnQRC9EsWWJW06U=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v15.4.0"
+    },
     "slack-reminder": {
         "cargoLock": null,
         "date": null,
