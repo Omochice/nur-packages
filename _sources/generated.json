@@ -493,6 +493,27 @@
         },
         "version": "v0.2.0"
     },
+    "openpencil": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "openpencil",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "open-pencil",
+            "repo": "open-pencil",
+            "rev": "v0.19.0",
+            "sha256": "sha256-EMviVM51Y3eJEnWKKup+HONPxKVfsP/0UUJ0D8dVqV4=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.19.0"
+    },
     "pinact": {
         "cargoLock": null,
         "date": null,

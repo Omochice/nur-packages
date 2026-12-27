@@ -268,6 +268,17 @@
       sha256 = "sha256-kMo8nmyuuaL16QwXxPcLHS3F64vSLfNCgXM31vUUgPo=";
     };
   };
+  openpencil = {
+    pname = "openpencil";
+    version = "v0.19.0";
+    src = fetchFromGitHub {
+      owner = "open-pencil";
+      repo = "open-pencil";
+      rev = "v0.19.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-EMviVM51Y3eJEnWKKup+HONPxKVfsP/0UUJ0D8dVqV4=";
+    };
+  };
   pinact = {
     pname = "pinact";
     version = "v5.0.2";

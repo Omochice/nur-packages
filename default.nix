@@ -81,6 +81,7 @@ in
   oh-my-mermaid = pkgs.callPackage ./pkgs/oh-my-mermaid/default.nix {
     source = sources.oh-my-mermaid;
   };
+  openpencil = pkgs.callPackage ./pkgs/openpencil/default.nix { source = sources.openpencil; };
   pinact = pkgs.callPackage ./pkgs/pinact/default.nix { source = sources.pinact; };
   roots = pkgs.callPackage ./pkgs/roots/default.nix { source = sources.roots; };
   salesforce-cli = pkgs.callPackage ./pkgs/salesforce-cli/default.nix {
