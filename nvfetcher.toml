@@ -98,6 +98,10 @@ src.manual = "v0.83.5"
 fetch.github = "oh-my-mermaid/oh-my-mermaid"
 src.manual = "v0.2.0"
 
+[openpencil]
+fetch.github = "open-pencil/open-pencil"
+src.manual = "v0.19.0"
+
 [pinact]
 fetch.github = "suzuki-shunsuke/pinact"
 src.manual = "v5.0.2"
