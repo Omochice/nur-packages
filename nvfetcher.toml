@@ -116,7 +116,7 @@ src.manual = "2.146.3"
 
 [secretlint]
 fetch.github = "secretlint/secretlint"
-src.manual = "v15.4.0"
+src.manual = "v15.5.0"
 
 [slack-reminder]
 fetch.github = "skanehira/slack-reminder"
