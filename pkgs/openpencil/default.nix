@@ -64,6 +64,7 @@ stdenv.mkDerivation (finalAttrs: {
     dontConfigure = true;
     # Every supported platform is fetched so that one hash holds on all of them.
     # `bun pm fetch` is not used because it cannot be limited to a workspace, and the whole repository needs several gigabytes.
+    # Bun hard-links files on Linux by default, which is not used because marking a program executable would then change the cache too.
     buildPhase = ''
       runHook preBuild
       export BUN_INSTALL_CACHE_DIR=$TMPDIR/deps/bun-cache
@@ -72,7 +73,9 @@ stdenv.mkDerivation (finalAttrs: {
         --frozen-lockfile \
         --ignore-scripts \
         --os darwin --os linux \
-        --cpu arm64 --cpu x64
+        --cpu arm64 --cpu x64 \
+        --libc "*" \
+        --backend copyfile
       # Bun links versions by absolute path, and an offline install does not need the links.
       find "$BUN_INSTALL_CACHE_DIR" -mindepth 2 -maxdepth 3 -type l -delete
       find "$BUN_INSTALL_CACHE_DIR" -mindepth 1 -maxdepth 2 -type d -empty -delete
