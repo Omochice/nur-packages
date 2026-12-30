@@ -87,13 +87,13 @@
   };
   gh-infra = {
     pname = "gh-infra";
-    version = "v0.26.1";
+    version = "v0.27.1";
     src = fetchFromGitHub {
       owner = "babarot";
       repo = "gh-infra";
-      rev = "v0.26.1";
+      rev = "v0.27.1";
       fetchSubmodules = false;
-      sha256 = "sha256-LvnWFgrkxVNZWIyadyVuBYx8r4M9Lj1N1r754JfEBpc=";
+      sha256 = "sha256-kbIX/Obo69zRQ4X42opOT7N/u2E1V5pne7PVYHMBGNc=";
     };
   };
   gh-triage = {
