@@ -25,6 +25,6 @@ buildGoLatestModule {
   # read-only /homeless-shelter during the build
   preCheck = "export HOME=$(mktemp -d)";
   subPackages = [ "cmd/glci" ];
-  vendorHash = "sha256-XOpUoZGQy6eZxHIfi52Bfpwg5GKj0DUSPDG+vx02Hs4=";
+  vendorHash = "sha256-QkV9wuNQPGQQ9fVbff+kv4M5afgcqdwdxUMINXGppXY=";
   # keep-sorted end
 }
