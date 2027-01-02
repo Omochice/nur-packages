@@ -10,7 +10,7 @@ rustPlatform.buildRustPackage rec {
   inherit (source) pname src version;
   # keep-sorted start block=yes
   buildInputs = [ openssl ];
-  cargoHash = "sha256-sOrhE1Uqnm45eWEj6+qTbmn7ie3HoPsah5ZzWLCqLnA=";
+  cargoHash = "sha256-LKrvJk/Sfso0yd6iZU0KWrsJfTltYVR6WV6busaejyI=";
   doCheck = true;
   meta = with lib; {
     # keep-sorted start
