@@ -289,12 +289,12 @@
             "name": null,
             "owner": "alesbrelih",
             "repo": "gitlab-ci-ls",
-            "rev": "1.4.0",
-            "sha256": "sha256-NOPvNm+bdX+iFeBopRF4RFKFM4xfKi2WabuBhpMm6vQ=",
+            "rev": "1.5.0",
+            "sha256": "sha256-oNPr4yWX9krALiyLqpr18b6NL08dgCqaWY4XoW3HhzE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1.4.0"
+        "version": "1.5.0"
     },
     "gitlab-ci-verify": {
         "cargoLock": null,

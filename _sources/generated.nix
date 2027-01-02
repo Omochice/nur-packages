@@ -153,13 +153,13 @@
   };
   gitlab-ci-ls = {
     pname = "gitlab-ci-ls";
-    version = "1.4.0";
+    version = "1.5.0";
     src = fetchFromGitHub {
       owner = "alesbrelih";
       repo = "gitlab-ci-ls";
-      rev = "1.4.0";
+      rev = "1.5.0";
       fetchSubmodules = false;
-      sha256 = "sha256-NOPvNm+bdX+iFeBopRF4RFKFM4xfKi2WabuBhpMm6vQ=";
+      sha256 = "sha256-oNPr4yWX9krALiyLqpr18b6NL08dgCqaWY4XoW3HhzE=";
     };
   };
   gitlab-ci-verify = {
