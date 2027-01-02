@@ -311,13 +311,13 @@
   };
   secretlint = {
     pname = "secretlint";
-    version = "v15.5.0";
+    version = "v15.6.0";
     src = fetchFromGitHub {
       owner = "secretlint";
       repo = "secretlint";
-      rev = "v15.5.0";
+      rev = "v15.6.0";
       fetchSubmodules = false;
-      sha256 = "sha256-+6+4jUOP3QmFaifnvkrTUZmBbj1E1vT+HHWzn+mlSMw=";
+      sha256 = "sha256-qRyg0r+Ab4ceG+mGUGJLU5/GzBQR2kbJUKVsaDE99fY=";
     };
   };
   slack-reminder = {

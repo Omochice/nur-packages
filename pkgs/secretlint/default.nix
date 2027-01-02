@@ -47,7 +47,7 @@ stdenv.mkDerivation (finalAttrs: {
     fetcherVersion = 3;
     hash = finalAttrs.pnpmDepsHash;
   };
-  pnpmDepsHash = "sha256-v4l6vZ2aVpnIFX/I6zj8PMUrsvvMce9qS1HsW04/70I=";
+  pnpmDepsHash = "sha256-8C+3/wk++s1zdrbYJCH2wrx9FQg/ewu351gNyy/f0hM=";
   pnpmWorkspaces = [ "binary-compiler..." ];
   # keep-sorted end
 
