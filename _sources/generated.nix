@@ -248,13 +248,13 @@
   };
   octocov = {
     pname = "octocov";
-    version = "v0.83.5";
+    version = "v0.83.6";
     src = fetchFromGitHub {
       owner = "k1LoW";
       repo = "octocov";
-      rev = "v0.83.5";
+      rev = "v0.83.6";
       fetchSubmodules = false;
-      sha256 = "sha256-btw9mgwm9y1QsvqU/Gz1/VuupR+M8CPh9Y79Lji0Iyo=";
+      sha256 = "sha256-jEBHdmFQ6bTphbQwoFy7MeK3Uf2QFbygcPQyndQ0VrY=";
     };
   };
   oh-my-mermaid = {
