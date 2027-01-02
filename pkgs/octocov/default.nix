@@ -22,6 +22,6 @@ buildGoLatestModule rec {
   meta.homepage = "https://github.com/k1LoW/octocov";
   meta.license = lib.licenses.mit;
   meta.mainProgram = "octocov";
-  vendorHash = "sha256-rPOUZkGSpLpq4AuJ5FHlZDwJ24/XSGWqiFtsPuMqMyw=";
+  vendorHash = "sha256-o5/NdCG0THjlXjgz8whlD0Lv6Dx7UTiD7lQtwy9bR5g=";
   # keep-sorted end
 }
