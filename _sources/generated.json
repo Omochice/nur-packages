@@ -465,12 +465,12 @@
             "name": null,
             "owner": "k1LoW",
             "repo": "octocov",
-            "rev": "v0.83.5",
-            "sha256": "sha256-btw9mgwm9y1QsvqU/Gz1/VuupR+M8CPh9Y79Lji0Iyo=",
+            "rev": "v0.83.6",
+            "sha256": "sha256-jEBHdmFQ6bTphbQwoFy7MeK3Uf2QFbygcPQyndQ0VrY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.83.5"
+        "version": "v0.83.6"
     },
     "oh-my-mermaid": {
         "cargoLock": null,
