@@ -585,12 +585,12 @@
             "name": null,
             "owner": "secretlint",
             "repo": "secretlint",
-            "rev": "v15.5.0",
-            "sha256": "sha256-+6+4jUOP3QmFaifnvkrTUZmBbj1E1vT+HHWzn+mlSMw=",
+            "rev": "v15.6.0",
+            "sha256": "sha256-qRyg0r+Ab4ceG+mGUGJLU5/GzBQR2kbJUKVsaDE99fY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v15.5.0"
+        "version": "v15.6.0"
     },
     "slack-reminder": {
         "cargoLock": null,
